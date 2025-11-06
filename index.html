@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natan Alves | Portfólio</title>
+  <style>
+    /* ===== Estilos gerais ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #0a0a0a;
+      color: #e0e0e0;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: #00ff88;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      text-shadow: 0 0 8px #00ff88;
+    }
+
+    /* ===== Cabeçalho ===== */
+    header {
+      background: #111;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #00ff88;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      color: #00ff88;
+      font-size: 1.8rem;
+      text-shadow: 0 0 10px #00ff88;
+    }
+
+    nav a {
+      margin-left: 25px;
+      font-weight: 500;
+    }
+
+    /* ===== Seções ===== */
+    section {
+      padding: 80px 10%;
+      text-align: center;
+    }
+
+    h2 {
+      color: #00ff88;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #00ff88;
+    }
+
+    p {
+      max-width: 700px;
+      margin: 0 auto 30px auto;
+      font-size: 1.1rem;
+    }
+
+    /* ===== Sobre ===== */
+    .sobre img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #00ff88;
+      margin-bottom: 20px;
+    }
+
+    /* ===== Projetos ===== */
+    .projetos {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    .projeto {
+      background: #111;
+      padding: 20px;
+      border-radius: 10px;
+      width: 280px;
+      box-shadow: 0 0 15px rgba(0, 255, 136, 0.2);
+      transition: 0.3s;
+    }
+
+    .projeto:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px rgba(0, 255, 136, 0.4);
+    }
+
+    .projeto h3 {
+      color: #00ff88;
+      margin-bottom: 10px;
+    }
+
+    /* ===== Contato ===== */
+    .contato a {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px 20px;
+      border: 1px solid #00ff88;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .contato a:hover {
+      background: #00ff88;
+      color: #111;
+      box-shadow: 0 0 15px #00ff88;
+    }
+
+    /* ===== Rodapé ===== */
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      border-top: 2px solid #00ff88;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Natan Alves</h1>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="sobre" class="sobre">
+    <img src="https://via.placeholder.com/150" alt="Foto de Natan Alves">
+    <h2>Sobre Mim</h2>
+    <p>Olá! 👋 Meu nome é <strong>Natan Alves</strong>, tenho 16 anos, sou de Mineiros e estou estudando programação. 
+    Gosto de criar, aprender e explorar novas tecnologias para construir o futuro com código.</p>
+  </section>
+
+  <section id="projetos">
+    <h2>Meus Projetos</h2>
+    <div class="projetos">
+      <div class="projeto">
+        <h3>Projeto 1</h3>
+        <p>Breve descrição do projeto. Você pode adicionar links e detalhes aqui.</p>
+      </div>
+      <div class="projeto">
+        <h3>Projeto 2</h3>
+        <p>Outro projeto interessante que mostra suas habilidades de programação.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="contato">
+    <h2>Contato</h2>
+    <p>Entre em contato comigo pelas redes sociais:</p>
+    <a href="https://instagram.com/natann__062" target="_blank">Instagram</a>
+    <a href="mailto:seuemail@email.com">E-mail</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Natan Alves — Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
